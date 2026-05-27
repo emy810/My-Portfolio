@@ -15,18 +15,17 @@ document.getElementById("colorButton").onclick = function () {
   ensureContrast(this, randomBg);
 };
 
-// Helper function to convert hex color to RGB
+
 function hexToRgb(hex) {
   const bigint = parseInt(hex.slice(1), 16);
   return [(bigint >> 16) & 255, (bigint >> 8) & 255, bigint & 255];
 }
 
-// Helper function to convert RGB string to array
+
 function rgbStringToArray(rgbString) {
   return rgbString.match(/\d+/g).map(Number);
 }
 
-// Function to ensure sufficient contrast
 function ensureContrast(button, bgColor) {
   const textColor = window.getComputedStyle(button).color;
   const bgRgb = hexToRgb(bgColor);
@@ -37,7 +36,7 @@ function ensureContrast(button, bgColor) {
 
   const contrastRatio = getContrastRatio(bgLuminance, textLuminance);
 
-  // If contrast ratio is less than 4.5:1, adjust text color
+
   if (contrastRatio < 4.5) {
     button.style.color = bgLuminance > 0.5 ? "black" : "white";
   }
