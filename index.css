@@ -285,7 +285,7 @@ footer:hover {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 
-/* Tablet layout: stack cards vertically */
+
 @media (max-width: 900px) {
   .education-section,
   .experience-cards,
@@ -301,8 +301,6 @@ footer:hover {
     width: 100%;
   }
 }
-
-/* Mobile layout: reduce padding and font sizes */
 @media (max-width: 600px) {
   .about-me {
     padding: 1rem;
